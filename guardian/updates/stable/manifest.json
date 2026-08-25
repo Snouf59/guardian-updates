@@ -3,57 +3,57 @@
   "schemaVersion": 2,
   "product": "Guardian",
   "channel": "stable",
-  "releaseId": "GDN-1.7.0-20260825",
-  "latestVersion": "1.7.0",
-  "publishedAt": "2026-08-25T10:19:00+02:00",
-  "title": "Guardian V1.7.0",
-  "summary": "Connexion du Centre de mises à jour à un dépôt de publication QSE NORD.",
+  "releaseId": "GDN-1.8.0-20260825",
+  "latestVersion": "1.8.0",
+  "publishedAt": "2026-08-25T14:45:00+02:00",
+  "title": "Guardian V1.8.0",
+  "summary": "Guardian Storage, sauvegardes locales et préparation de la synchronisation multi-entreprises.",
   "critical": false,
   "mandatory": false,
   "notes": [
-    "Connexion à un dépôt QSE NORD configurable.",
-    "Sélection distincte des paquets Fedora et Debian / Ubuntu / Mint.",
-    "Support des URLs relatives dans le manifeste.",
-    "Release ID, date de publication et niveau de criticité.",
-    "Test de connexion au serveur depuis Guardian.",
-    "Guardian Update Agent V1.7 conservé pour Windows et Linux."
+    "Guardian Storage : base locale structurée IndexedDB.",
+    "Migration V1.7 → V1.8 avec sauvegarde préalable.",
+    "Sauvegardes locales internes et export/import JSON.",
+    "Guardian Sync Core et file de synchronisation par tenant.",
+    "Gestion des appareils et mode hors connexion.",
+    "Schéma SQL de référence pour le futur moteur SQLite/PostgreSQL."
   ],
   "packages": {
     "windows": {
-      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "size": 830577,
-      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
     },
     "fedora": {
-      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "size": 830577,
-      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
     },
     "debian": {
-      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "size": 830577,
-      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
     },
     "linux": {
-      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "size": 830577,
-      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
     },
     "mac": {
-      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
-      "size": 830577,
-      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
     },
     "portable": {
-      "url": "GUARDIAN_V1.7.0_PORTABLE.html",
-      "fileName": "GUARDIAN_V1.7.0_PORTABLE.html",
-      "size": 667238,
-      "sha256": "1a62ae23437f5560eb77f7b6f29cd67af970dc8552a53c29b47119821b5a9088"
+      "url": "GUARDIAN_V1.8.0_PORTABLE.html",
+      "fileName": "GUARDIAN_V1.8.0_PORTABLE.html",
+      "size": 681456,
+      "sha256": "fd0dafa710eca85208b42aef6c24237ea119ff34d8d73eefdce1516bbbc62728"
     }
   }
 }
