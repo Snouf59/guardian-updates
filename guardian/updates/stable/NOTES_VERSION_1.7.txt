@@ -1,0 +1,8 @@
+GUARDIAN V1.7.0
+
+- Connexion à un dépôt QSE NORD configurable.
+- Sélection distincte des paquets Fedora et Debian / Ubuntu / Mint.
+- Support des URLs relatives dans le manifeste.
+- Release ID, date de publication et niveau de criticité.
+- Test de connexion au serveur depuis Guardian.
+- Guardian Update Agent V1.7 conservé pour Windows et Linux.

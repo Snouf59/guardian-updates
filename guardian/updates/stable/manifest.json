@@ -1,0 +1,59 @@
+{
+  "guardianUpdateManifest": true,
+  "schemaVersion": 2,
+  "product": "Guardian",
+  "channel": "stable",
+  "releaseId": "GDN-1.7.0-20260825",
+  "latestVersion": "1.7.0",
+  "publishedAt": "2026-08-25T10:19:00+02:00",
+  "title": "Guardian V1.7.0",
+  "summary": "Connexion du Centre de mises à jour à un dépôt de publication QSE NORD.",
+  "critical": false,
+  "mandatory": false,
+  "notes": [
+    "Connexion à un dépôt QSE NORD configurable.",
+    "Sélection distincte des paquets Fedora et Debian / Ubuntu / Mint.",
+    "Support des URLs relatives dans le manifeste.",
+    "Release ID, date de publication et niveau de criticité.",
+    "Test de connexion au serveur depuis Guardian.",
+    "Guardian Update Agent V1.7 conservé pour Windows et Linux."
+  ],
+  "packages": {
+    "windows": {
+      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "size": 830577,
+      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+    },
+    "fedora": {
+      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "size": 830577,
+      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+    },
+    "debian": {
+      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "size": 830577,
+      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+    },
+    "linux": {
+      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "size": 830577,
+      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+    },
+    "mac": {
+      "url": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.7.0_UPDATE_PAYLOAD.zip",
+      "size": 830577,
+      "sha256": "65a7440f8b838e6b4d2e9d099d18df1cf288ef0d6bb9058f08da8e0a86afa005"
+    },
+    "portable": {
+      "url": "GUARDIAN_V1.7.0_PORTABLE.html",
+      "fileName": "GUARDIAN_V1.7.0_PORTABLE.html",
+      "size": 667238,
+      "sha256": "1a62ae23437f5560eb77f7b6f29cd67af970dc8552a53c29b47119821b5a9088"
+    }
+  }
+}
