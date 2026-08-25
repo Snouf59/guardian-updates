@@ -1,0 +1,10 @@
+Guardian V1.8.0
+
+- Guardian Storage : base locale structurée IndexedDB.
+- Migration automatique des données V1.7 vers V1.8 avec sauvegarde préalable.
+- Sauvegardes locales internes + export/import JSON.
+- Guardian Sync Core : file de synchronisation par entreprise et export de paquet.
+- Séparation tenant_id sur les données métier.
+- Gestion des appareils et statut hors connexion.
+- Source de mises à jour QSE NORD préconfigurée vers GitHub Pages.
+- Schéma SQL de référence inclus pour le futur moteur SQLite/PostgreSQL.

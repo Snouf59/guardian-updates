@@ -1,0 +1,59 @@
+{
+  "guardianUpdateManifest": true,
+  "schemaVersion": 2,
+  "product": "Guardian",
+  "channel": "stable",
+  "releaseId": "GDN-1.8.0-20260825",
+  "latestVersion": "1.8.0",
+  "publishedAt": "2026-08-25T14:45:00+02:00",
+  "title": "Guardian V1.8.0",
+  "summary": "Guardian Storage, sauvegardes locales et préparation de la synchronisation multi-entreprises.",
+  "critical": false,
+  "mandatory": false,
+  "notes": [
+    "Guardian Storage : base locale structurée IndexedDB.",
+    "Migration V1.7 → V1.8 avec sauvegarde préalable.",
+    "Sauvegardes locales internes et export/import JSON.",
+    "Guardian Sync Core et file de synchronisation par tenant.",
+    "Gestion des appareils et mode hors connexion.",
+    "Schéma SQL de référence pour le futur moteur SQLite/PostgreSQL."
+  ],
+  "packages": {
+    "windows": {
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
+    },
+    "fedora": {
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
+    },
+    "debian": {
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
+    },
+    "linux": {
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
+    },
+    "mac": {
+      "url": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "fileName": "GUARDIAN_V1.8.0_UPDATE_PAYLOAD.zip",
+      "size": 835505,
+      "sha256": "376985eb7f555aed621454a7916aa327afeac25020d6ea2d0ed5bf33034e2101"
+    },
+    "portable": {
+      "url": "GUARDIAN_V1.8.0_PORTABLE.html",
+      "fileName": "GUARDIAN_V1.8.0_PORTABLE.html",
+      "size": 681456,
+      "sha256": "fd0dafa710eca85208b42aef6c24237ea119ff34d8d73eefdce1516bbbc62728"
+    }
+  }
+}
