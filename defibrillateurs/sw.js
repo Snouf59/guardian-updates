@@ -10,7 +10,8 @@ const ASSETS = [
   './', 'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/app.js', 'js/data.js', 'js/geo.js', 'js/hours.js', 'js/guide.js', 'js/map.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
-  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
+  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/qsenord-logo.png',
+  'fonts/inter-var-latin.woff2'
 ];
 
 self.addEventListener('install', (e) => {

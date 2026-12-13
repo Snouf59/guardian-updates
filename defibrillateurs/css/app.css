@@ -1,22 +1,28 @@
+/* Charte graphique QSE NORD (www.qsenord.com) : anthracite, orange, or, crème, police Inter.
+   Le rouge est réservé à l'urgence (numéros, arrêt cardiaque). */
+@font-face { font-family: Inter; src: url(../fonts/inter-var-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 :root {
-  --red: #b3001b; --red-d: #8a0015; --green: #0a7d33; --blue: #1565c0; --amber: #8a5a00;
-  --bg: #f4f5f7; --card: #fff; --text: #14171c; --muted: #5b6470; --line: #e1e4e9;
-  --radius: 14px; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 14px rgba(0,0,0,.06);
+  --orange: #f58220; --gold: #f4bd43; --orange-t: #99500d; --orange-big: #b75d0e;
+  --anthracite: #343638; --ink: #3f4247; --graphite: #45474a;
+  --cta: linear-gradient(135deg, var(--orange), var(--gold));
+  --red: #c43b3b; --red-d: #9e2b2b; --green: #14845a; --blue: #2f5f8f; --amber: #8a5a00;
+  --bg: #f4f3f1; --card: #fff; --text: #343638; --muted: #5b5d60; --line: #deddda;
+  --radius: 14px; --shadow: 0 1px 2px rgba(63,66,71,.06), 0 10px 26px rgba(63,66,71,.10);
   --tabs: 64px;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0f1216; --card: #1a1f26; --text: #eef1f5; --muted: #a3acb8; --line: #2a313b; --shadow: none; --green: #3ccf72; --amber: #f2b84b; }
+  :root { --bg: #2a2b2d; --card: #343638; --text: #f4f3f1; --muted: #c4c2bd; --line: #4b4d50; --shadow: none; --green: #4fd39a; --amber: #f4bd43; --orange-t: #f7a14f; --orange-big: #f7a14f; --red: #ff7a7a; }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; background: var(--bg); color: var(--text); padding-bottom: calc(var(--tabs) + env(safe-area-inset-bottom)); }
+body { margin: 0; font: 16px/1.45 Inter, system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; background: var(--bg); color: var(--text); padding-bottom: calc(var(--tabs) + env(safe-area-inset-bottom)); }
 a { color: var(--blue); }
 @media (prefers-color-scheme: dark) { a { color: #7fb3ff; } }
 button, input, a.primary, a.ghost { font: inherit; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; z-index: 99; background: #fff; padding: 8px; }
-:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 
 .top { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; padding-top: calc(10px + env(safe-area-inset-top)); background: var(--red); color: #fff; }
 .brand { display: flex; gap: 10px; align-items: center; }
@@ -132,3 +138,48 @@ dialog::backdrop { background: rgba(0,0,0,.55); }
 .top .by b { display: block; font-size: .9rem; letter-spacing: .03em; }
 .card.qse { border-left: 5px solid var(--red); }
 .card .primary { margin-top: 6px; }
+
+/* ===================================================== Charte QSE NORD */
+h1, h2, .brand b, .name, .dist b, .live-dist { letter-spacing: -.02em; }
+h1 { font-weight: 800; color: var(--text); }
+.top { background: #f4f3f1; color: var(--anthracite); border-bottom: 4px solid var(--orange); }
+.brand b { font-weight: 800; font-size: 1.1rem; }
+.brand small { opacity: 1; color: #5b5d60; }
+.top .by { display: flex; align-items: center; border: 0; padding: 0; margin: 0 0 0 auto; }
+.top .by img { height: 40px; width: auto; display: block; border-radius: 6px; }
+.net { background: var(--red); color: #fff; margin-left: 8px; }
+.sos { background: var(--anthracite); }
+.call { color: var(--red); }
+.cpr { background: var(--red); border-color: var(--red); }
+.section { color: var(--orange-t); font-weight: 800; font-size: .82rem; letter-spacing: .12em; }
+.primary { background: var(--cta); color: var(--anthracite); font-weight: 800; box-shadow: 0 6px 16px rgba(245,130,32,.28); }
+.primary:active { background: var(--orange); }
+.ghost { border-color: var(--line); background: var(--card); }
+.dae.best { border: 3px solid var(--orange); }
+.dist b { color: var(--orange-big); font-weight: 800; }
+.tabs button[aria-current] { color: var(--orange-t); }
+.tabs button[aria-current]::after { content: ""; width: 28px; height: 3px; border-radius: 3px; background: var(--orange); }
+.card.note, .card.qse { border-left: 5px solid var(--orange); }
+.card.warn { border-left-color: var(--red); }
+.reassure { background: rgba(245,130,32,.10); }
+.arrow { color: var(--orange-big); border-color: var(--orange); }
+.cpr-mode h2 { color: var(--red); }
+.pulse { background: var(--red); }
+.numbers a { background: var(--red); }
+.callrow .call { border-color: var(--red); }
+.spinner { border-top-color: var(--orange); }
+.badge.unk { background: rgba(244,189,67,.22); color: var(--amber); }
+a { color: var(--blue); }
+@media (prefers-color-scheme: dark) {
+  a { color: #f7a14f; }
+  .top { background: #2f3032; color: #f4f3f1; }
+  .brand small { color: #c4c2bd; }
+  .dist b, .tabs button[aria-current], .cpr-mode h2 { color: var(--orange-big); }
+  .badge.ko { color: #ff9a9a; }
+}
+.qse-logo { display: block; max-width: 220px; height: auto; margin: 6px 0 10px; border-radius: 8px; }
+/* Urgence : rouge fixe et lisible dans les deux modes */
+.call, .callrow .call { color: #c43b3b; }
+.cpr, .numbers a { background: #c43b3b; border-color: #c43b3b; color: #fff; }
+.pulse { background: #c43b3b; }
+a.primary, button.primary, a.ghost, button.ghost { font-weight: 800; }

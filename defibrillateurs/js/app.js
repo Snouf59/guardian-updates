@@ -7,7 +7,7 @@ import { bearing, cardinal, dms, fmtDistance, fmtWalk } from './geo.js';
 import { hoursStatus, hoursText } from './hours.js';
 import { Metronome, NUMBERS, SHEETS } from './guide.js';
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 const GEOCODER = 'https://data.geopf.fr/geocodage';
 const FLAG = { EXT: 1, LIBRE: 2, PCSEC: 4, ACCUEIL: 8, MOBILE: 16, NON_VALIDE: 32, ETAT_INCONNU: 64 };
 const DECLARE_URL = 'https://geodae.atlasante.fr/apropos';
@@ -464,7 +464,7 @@ function renderInfo() {
         h('li', {}, 'L\'itinéraire s\'ouvre dans l\'application de cartographie de votre choix, selon ses propres conditions.'))),
     h('div', { class: 'card' }, h('b', {}, 'Avertissement'),
       h('p', { class: 'small' }, 'Application indépendante, gratuite et non officielle. Elle ne remplace pas l\'appel aux secours : en cas d\'urgence, appelez d\'abord le 15, le 18 ou le 112. L\'exactitude et la disponibilité des défibrillateurs ne peuvent être garanties.')),
-    h('div', { class: 'card qse' }, h('b', {}, 'Proposé par QSE NORD'),
+    h('div', { class: 'card qse' }, h('img', { class: 'qse-logo', src: 'icons/qsenord-logo.png', alt: 'QSE NORD – Prévenir, Former, Protéger', width: '220', height: '69' }), h('b', {}, 'Proposé par QSE NORD'),
       h('p', {}, 'Organisme de formation et de conseil en prévention des risques professionnels, basé dans les Hauts-de-France, certifié Qualiopi et habilité INRS : SST, premiers secours, sécurité incendie, gestion de crise.'),
       h('p', { class: 'small' }, 'Cette application est mise gratuitement à disposition de tous, sans publicité.'),
       h('a', { class: 'primary', href: QSE_URL, target: '_blank', rel: 'noopener' }, 'Découvrir QSE NORD →')),

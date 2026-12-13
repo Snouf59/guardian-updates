@@ -27,7 +27,7 @@ export async function initMap(el, { center, results, onSelect, hint }) {
   const renderer = L.canvas({ padding: 0.3 });
   let seq = 0;
 
-  const colors = (r) => (r.flags & 1 ? '#0a7d33' : '#b3001b');
+  const colors = (r) => (r.flags & 1 ? '#14845a' : '#f58220');
   async function refresh() {
     const my = ++seq;
     if (map.getZoom() < 13) {
@@ -42,7 +42,7 @@ export async function initMap(el, { center, results, onSelect, hint }) {
     if (!list) { hint.textContent = 'Zone trop grande : zoomez.'; hint.hidden = false; return; }
     hint.hidden = true;
     for (const r of list) {
-      L.circleMarker([r.lat, r.lon], { renderer, radius: 8, weight: 2, color: '#fff', fillColor: colors(r), fillOpacity: 0.95 })
+      L.circleMarker([r.lat, r.lon], { renderer, radius: 8, weight: 2, color: '#343638', fillColor: colors(r), fillOpacity: 0.95 })
         .on('click', () => onSelect(r)).addTo(layer);
     }
   }
