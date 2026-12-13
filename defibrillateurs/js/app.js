@@ -7,10 +7,11 @@ import { bearing, cardinal, dms, fmtDistance, fmtWalk } from './geo.js';
 import { hoursStatus, hoursText } from './hours.js';
 import { Metronome, NUMBERS, SHEETS } from './guide.js';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const GEOCODER = 'https://data.geopf.fr/geocodage';
 const FLAG = { EXT: 1, LIBRE: 2, PCSEC: 4, ACCUEIL: 8, MOBILE: 16, NON_VALIDE: 32, ETAT_INCONNU: 64 };
 const DECLARE_URL = 'https://geodae.atlasante.fr/apropos';
+const QSE_URL = 'https://www.qsenord.com';
 
 // ---------------------------------------------------------------- nom affiché
 // Beaucoup d'exploitants saisissent le modèle de l'appareil comme « nom » :
@@ -436,7 +437,8 @@ function renderGuide() {
   add(root, h('h2', { class: 'section' }, 'Numéros d\'urgence'),
     h('ul', { class: 'numbers' }, NUMBERS.map((n) => h('li', {}, h('a', { href: `${n.sms ? 'sms' : 'tel'}:${n.n}` }, h('b', {}, n.n)), h('span', {}, h('strong', {}, n.label), h('br'), n.desc)))),
     h('div', { class: 'card note' }, h('b', {}, 'Ces conseils ne remplacent pas une formation.'),
-      h('p', {}, 'Quelques heures suffisent pour apprendre les gestes qui sauvent : PSC (Prévention et secours civiques de niveau 1), Gestes qui sauvent, ou SST (Sauveteur secouriste du travail) en entreprise.')));
+      h('p', {}, 'Quelques heures suffisent pour apprendre les gestes qui sauvent : PSC (Premiers secours citoyen), Gestes qui sauvent, ou SST (Sauveteur secouriste du travail) en entreprise.'),
+      h('a', { class: 'primary', href: QSE_URL, target: '_blank', rel: 'noopener' }, 'Se former avec QSE NORD →')));
 }
 
 // ---------------------------------------------------------------- infos
@@ -462,7 +464,11 @@ function renderInfo() {
         h('li', {}, 'L\'itinéraire s\'ouvre dans l\'application de cartographie de votre choix, selon ses propres conditions.'))),
     h('div', { class: 'card' }, h('b', {}, 'Avertissement'),
       h('p', { class: 'small' }, 'Application indépendante, gratuite et non officielle. Elle ne remplace pas l\'appel aux secours : en cas d\'urgence, appelez d\'abord le 15, le 18 ou le 112. L\'exactitude et la disponibilité des défibrillateurs ne peuvent être garanties.')),
-    h('p', { class: 'muted small center' }, `DAE à proximité v${APP_VERSION} · proposé par QSE NORD · Fonds de carte © IGN – Géoplateforme`));
+    h('div', { class: 'card qse' }, h('b', {}, 'Proposé par QSE NORD'),
+      h('p', {}, 'Organisme de formation et de conseil en prévention des risques professionnels, basé dans les Hauts-de-France, certifié Qualiopi et habilité INRS : SST, premiers secours, sécurité incendie, gestion de crise.'),
+      h('p', { class: 'small' }, 'Cette application est mise gratuitement à disposition de tous, sans publicité.'),
+      h('a', { class: 'primary', href: QSE_URL, target: '_blank', rel: 'noopener' }, 'Découvrir QSE NORD →')),
+    h('p', { class: 'muted small center' }, `DAE à proximité v${APP_VERSION} · QSE NORD · Fonds de carte © IGN – Géoplateforme`));
 }
 
 async function saveZone(e) {

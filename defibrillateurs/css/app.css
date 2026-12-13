@@ -128,3 +128,7 @@ dialog::backdrop { background: rgba(0,0,0,.55); }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media (max-width: 380px) { .sos { grid-template-columns: repeat(3, 1fr); } .cpr { grid-column: 1 / -1; min-height: 48px; flex-direction: row; gap: 8px; } }
 .why { margin: -2px 6px 8px; }
+.top .by { color: #fff; text-decoration: none; font-size: .78rem; text-align: right; line-height: 1.2; border: 1px solid rgba(255,255,255,.55); border-radius: 10px; padding: 5px 9px; margin-left: auto; margin-right: 8px; }
+.top .by b { display: block; font-size: .9rem; letter-spacing: .03em; }
+.card.qse { border-left: 5px solid var(--red); }
+.card .primary { margin-top: 6px; }
