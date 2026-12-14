@@ -24,6 +24,17 @@ const $ = (s) => document.querySelector(s);
 const clear = (el) => { el.replaceChildren(); return el; };
 let toastTimer;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 4000); }
+// Confirmation intégrée à la page (les fenêtres confirm() sont bloquées dans certains cadres d'affichage).
+function ask(text, okLabel) {
+  return new Promise((resolve) => {
+    const dlg = $('#sheet'); const body = clear($('#sheetBody'));
+    const done = (v) => { dlg.close(); resolve(v); };
+    body.append(h('h2', { id: 'sheetTitle' }, text),
+      h('div', { class: 'actions' }, h('button', { class: 'primary', type: 'button', onclick: () => done(true) }, okLabel), h('button', { class: 'ghost', type: 'button', onclick: () => done(false) }, 'Annuler')));
+    dlg.addEventListener('cancel', () => resolve(false), { once: true });
+    dlg.showModal();
+  });
+}
 const led = (color, on, blink) => h('span', { class: `led ${color}${on ? ' on' : ''}${on && blink ? ' blink' : ''}`, 'aria-hidden': 'true' });
 
 // ---------------------------------------------------------------- navigation
@@ -333,9 +344,10 @@ function hint(s) {
 }
 
 // --- fin et débriefing
-function finish() {
+async function finish() {
   if (!sim) return;
-  if (!confirm('Terminer l’exercice et afficher le bilan ?')) return;
+  if (!(await ask('Terminer l’exercice et afficher le bilan ?', 'Terminer'))) return;
+  if (!sim) return;
   stopLoop(); sim.end();
   const r = evaluate(sim);
   store.addResult({ type: 'scenario', id: sim.scn.id, titre: sim.scn.titre, mode, score: r.score, acquis: r.acquis, duree: r.duree });
@@ -441,8 +453,8 @@ function renderBilan() {
     h('p', {}, bestQuiz ? `Meilleur score : ${bestQuiz.detail} (${bestQuiz.score} %) le ${fmtD(bestQuiz.date)} – ${quizzes.length} tentative(s).` : 'Pas encore de quiz réalisé.'),
     h('p', { class: 'small muted' }, 'Ce relevé retrace l’utilisation d’un outil d’entraînement. Il ne constitue ni une attestation de formation ni une habilitation à intervenir sur un SSI : l’exploitant reste responsable de désigner et de former son personnel sur l’installation réelle.'),
     h('div', { class: 'actions no-print' },
-      h('button', { class: 'primary', type: 'button', onclick: () => { persist(); window.print(); } }, '🖨️ Imprimer / PDF'),
-      h('button', { class: 'ghost', type: 'button', onclick: () => { if (confirm('Effacer tous les résultats enregistrés sur cet appareil ?')) { store.reset(); renderBilan(); } } }, 'Effacer les résultats')));
+      h('button', { class: 'primary', type: 'button', onclick: () => { persist(); try { window.print(); } catch { toast('Impression indisponible ici : ouvrez l’application dans le navigateur.'); } } }, '🖨️ Imprimer / PDF'),
+      h('button', { class: 'ghost', type: 'button', onclick: async () => { if (await ask('Effacer tous les résultats enregistrés sur cet appareil ?', 'Effacer')) { store.reset(); renderBilan(); } } }, 'Effacer les résultats')));
 }
 
 // ---------------------------------------------------------------- Infos
