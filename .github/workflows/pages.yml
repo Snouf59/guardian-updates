@@ -1,4 +1,4 @@
-# Publication du site GitHub Pages : mises à jour Guardian + application « DAE à proximité ».
+# Publication du site GitHub Pages : mises à jour Guardian + applications « DAE à proximité » et « Simulateur SSI ».
 # Les données Géo'DAE sont téléchargées et préparées à chaque publication,
 # et au moins une fois par jour. Elles ne sont jamais enregistrées dans le dépôt.
 name: Publication du site
@@ -31,7 +31,9 @@ jobs:
           node-version: 22
 
       - name: Tests
-        run: node tools/test-dae.mjs
+        run: |
+          node tools/test-dae.mjs
+          node tools/test-ssi.mjs
 
       - name: Données Géo'DAE (base nationale des défibrillateurs)
         # Échoue, et donc ne publie rien, si les données semblent anormales :
@@ -42,7 +44,7 @@ jobs:
           --previous "https://snouf59.github.io/guardian-updates/defibrillateurs/data/meta.json"
 
       - name: Version de l'application (mise à jour du cache hors connexion)
-        run: sed -i "s/__BUILD__/${GITHUB_SHA::12}/" defibrillateurs/sw.js
+        run: sed -i "s/__BUILD__/${GITHUB_SHA::12}/" defibrillateurs/sw.js ssi/sw.js
 
       - name: Préparation du site
         run: |
